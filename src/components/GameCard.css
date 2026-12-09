@@ -1,0 +1,87 @@
+.game-card{
+    width: 100%;
+    max-width: 220px;
+    background:#1b2230;
+    border-radius:18px;
+    overflow:hidden;
+    cursor:pointer;
+    transition:all .35s ease;
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+    position: relative;
+}
+
+.game-card:hover{
+    transform:translateY(-8px) scale(1.02);
+    box-shadow:0 20px 40px rgba(37,99,235,.45);
+}
+
+.game-image-wrapper{
+    position: relative;
+    width: 100%;
+    height: 240px;
+    overflow: hidden;
+}
+
+.game-image{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+.game-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: 0.3s ease;
+}
+
+.check-icon{
+    width: 72px;
+    height: 72px;
+    color: #22c55e;
+    filter: drop-shadow(0 0 10px rgba(34, 197, 94, 0.9));
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 50%;
+    padding: 12px;
+}
+
+.game-card.selected .game-overlay{
+    background: rgba(0, 0, 0, 0.55);
+    opacity: 1;
+}
+
+.game-card.selected{
+    transform: translateY(-8px) scale(1.02);
+    box-shadow:0 20px 40px rgba(34,197,94,.35);
+}
+
+.game-info{
+    padding:14px;
+}
+
+.game-team{
+    display:inline-block;
+    background:#2563eb;
+    color:white;
+    padding:4px 10px;
+    border-radius:20px;
+    font-size:.75rem;
+    margin-bottom:10px;
+}
+
+.game-info h3{
+    margin:0;
+    color:white;
+    font-size:1rem;
+}
+
+.game-info p{
+    color:#94a3b8;
+    margin-top:8px;
+    font-size:.85rem;
+}

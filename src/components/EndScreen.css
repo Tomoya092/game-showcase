@@ -1,0 +1,250 @@
+.end-screen{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+    overflow:hidden;
+
+    padding:40px;
+
+    background:
+
+    linear-gradient(rgba(2,8,25,.92),rgba(5,12,35,.95)),
+
+    url("../assets/images/hero-bg.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+.glow{
+
+    position:absolute;
+
+    width:650px;
+
+    height:650px;
+
+    border-radius:50%;
+
+    background:#2563eb;
+
+    filter:blur(180px);
+
+    opacity:.18;
+
+    animation:pulse 5s infinite;
+
+}
+
+.end-card{
+
+    position:relative;
+
+    z-index:2;
+
+    max-width:900px;
+
+    width:100%;
+
+    padding:70px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    color:white;
+
+    backdrop-filter:blur(18px);
+
+    background:rgba(12,18,35,.45);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:0 0 60px rgba(0,0,0,.45);
+
+}
+
+.trophy{
+    font-size:5rem;
+    margin-bottom:25px;
+    transform:translateY(-10px);
+    animation:float 3s ease-in-out infinite;
+}
+
+.edition{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    padding:10px 24px;
+
+    border-radius:30px;
+
+    background:#2563eb;
+
+    font-weight:bold;
+
+    letter-spacing:2px;
+
+}
+
+.end-card h1{
+
+    margin-top:30px;
+
+    font-size:3.5rem;
+
+}
+
+.description{
+
+    margin-top:30px;
+
+    font-size:1.3rem;
+
+    line-height:1.8;
+
+}
+
+.center{
+
+    margin-top:35px;
+
+    line-height:1.8;
+
+    color:#d1d5db;
+
+}
+
+.chips{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    margin:40px 0;
+
+}
+
+.chips span{
+
+    background:#1d4ed8;
+
+    padding:12px 28px;
+
+    border-radius:30px;
+
+    font-weight:bold;
+
+}
+
+blockquote{
+
+    margin:45px auto;
+
+    max-width:700px;
+
+    font-size:1.35rem;
+
+    font-style:italic;
+
+    color:#cbd5e1;
+
+    line-height:1.8;
+
+}
+
+.divider{
+
+    width:220px;
+
+    height:3px;
+
+    margin:35px auto;
+
+    border-radius:20px;
+
+    background:linear-gradient(to right,#2563eb,#22c55e);
+
+}
+
+.end-card h3{
+
+    color:#22c55e;
+
+    font-size:2rem;
+
+    margin-bottom:20px;
+
+}
+
+.footer{
+
+    color:#9ca3af;
+
+    line-height:1.8;
+
+}
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+        opacity:.15;
+
+    }
+
+    50%{
+
+        transform:scale(1.15);
+
+        opacity:.25;
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+        opacity:.15;
+
+    }
+
+}
