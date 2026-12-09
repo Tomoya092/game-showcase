@@ -1,3 +1,4 @@
+import logoSena from './assets/games/logosena.png';
 import "./Hero.css";
 import LOGOSENA from "../assets/games/logosena.png";
 
@@ -6,7 +7,7 @@ function Hero() {
     <section className="hero">
       <div className="hero-content">
         <div className="imgsena">
-          <img src="/src/assets/games/logosena.png" alt="LogoSena" />
+          <img src={logoSena} alt="Logo SENA" />
         </div>
         <span className="badge">Presentación Oficial</span>
         <h2>Técnico en Programación de Videojuegos</h2>
